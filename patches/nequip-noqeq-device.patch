@@ -1,0 +1,26 @@
+diff --git a/nequip/nn/_electrostatic.py b/nequip/nn/_electrostatic.py
+index c3e024d..88300e9 100644
+--- a/nequip/nn/_electrostatic.py
++++ b/nequip/nn/_electrostatic.py
+@@ -82,7 +82,7 @@ class Qeq(GraphModuleMixin, torch.nn.Module):
+ 
+         num_atoms = pos.shape[0]
+         coeffs = torch.zeros((num_atoms, num_atoms), device=device)
+-        sigmas = self.sigma[species_idx].to(device)  # (num_pairs, )
++        sigmas = self.sigma.to(device)[species_idx]  # (num_pairs, )
+         gammas = torch.sqrt(
+             sigmas[pair_indices[0].long()] ** 2 + sigmas[pair_indices[1].long()] ** 2
+         )
+diff --git a/nequip/nn/_ewald.py b/nequip/nn/_ewald.py
+index b29293a..a2b52f3 100644
+--- a/nequip/nn/_ewald.py
++++ b/nequip/nn/_ewald.py
+@@ -42,7 +42,7 @@ class Ewald(GraphModuleMixin, torch.nn.Module):
+     def forward(self, data: AtomicDataDict.Type) -> AtomicDataDict.Type:
+         device = data[AtomicDataDict.POSITIONS_KEY].device
+         species_idx = data[AtomicDataDict.ATOM_TYPE_KEY]
+-        sigmas = torch.squeeze(self.sigma[species_idx].to(device), dim=1)
++        sigmas = torch.squeeze(self.sigma.to(device)[species_idx], dim=1)
+         charges = data[AtomicDataDict.CHARGES_KEY]  # (num_atoms, 1)
+ 
+         ptr = data["ptr"]

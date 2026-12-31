@@ -1,0 +1,14 @@
+numpy==2.2.6
+scipy==1.15.3
+ase==3.29.0
+e3nn==0.5.9
+opt-einsum-fx==0.1.4
+torch-ema==0.3
+torch-runstats==0.2.0
+PyYAML==6.0.3
+scikit-learn
+tqdm
+wandb==0.19.1
+matplotlib
+pandas
+setuptools<81

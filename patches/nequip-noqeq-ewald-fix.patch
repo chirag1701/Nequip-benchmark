@@ -1,0 +1,26 @@
+diff --git a/nequip/nn/_ewald.py b/nequip/nn/_ewald.py
+index a2b52f3..46a03af 100644
+--- a/nequip/nn/_ewald.py
++++ b/nequip/nn/_ewald.py
+@@ -142,7 +142,7 @@ class EwaldQeq(GraphModuleMixin, torch.nn.Module):
+             # Extract charges and electrostatic energy
+             charges = charges_and_lambda[:, :-1]
+             ele = [  0.5 * torch.sum(energy_matrix * charges_bi[:, None] * charges_bi[None, :]) + torch.sum(charges_bi * chi_bi)
+-                        for energy_matrix, charges_bi, chi_bi in zip(energy_matrices, charges, chi) ]
++                        for energy_matrix, charges_bi, chi_bi in zip(energy_matrices, charges, chi.view(batch_size, -1)) ]
+             ele = [e_qeq_bi / self.scale for e_qeq_bi in ele]
+             ele = torch.stack(ele)
+             data[AtomicDataDict.CHARGES_KEY] = charges.reshape(batch_size * natoms, -1)
+@@ -386,9 +386,9 @@ def get_shifts_within_cutoff(cell, cutoff):
+ 
+     shift = torch.ceil(cutoff / torch.abs(proj))
+     grid = torch.cartesian_prod(
+-        torch.arange(float(shift[0]), float(shift[0]) + 1, device=device),
+-        torch.arange(float(shift[1]), float(shift[1]) + 1, device=device),
+-        torch.arange(float(shift[2]), float(shift[2]) + 1, device=device),
++        torch.arange(-float(shift[0]), float(shift[0]) + 1, device=device),
++        torch.arange(-float(shift[1]), float(shift[1]) + 1, device=device),
++        torch.arange(-float(shift[2]), float(shift[2]) + 1, device=device),
+     )
+ 
+     return grid

@@ -95,8 +95,8 @@ def predict(model, config, data, frames, batch_size=5, device="cpu"):
     """Energies, forces and, for the charge models, atomic charges and electrostatic energies."""
     to_types, _ = instantiate(TypeMapper, prefix="dataset", optional_args=config)
     extra = {"total_charge": torch.zeros(1)} if "num_layers_charge" in config else {}
-    if device == "cpu" and extra:
-        batch_size = 1  # batched linear solves with MKL can return wrong charges for large cells
+    if device == "cpu" and any("hardness" in name for name in model.state_dict()):
+        batch_size = 1  # for NequIP-LR, batched linear solves with MKL can give wrong charges in large cells
     out = {}
     for start in range(0, len(frames), batch_size):
         chunk = frames[start : start + batch_size]

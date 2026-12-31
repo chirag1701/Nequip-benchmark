@@ -1,0 +1,142 @@
+run,dataset,model,n1,n2,r_max,n_train,n_val,n_test,seed,parameters,epochs,stopped_by,hours,weights,epoch_reported,force_mae,force_rmse,energy_mae,energy_rmse,epoch_saved,force_mae_best_model,energy_mae_best_model,val_force_mae_best_model,force_mae_last_model,energy_mae_last_model,val_force_mae_last_model,notes
+3bpa_lr_0-3,3BPA,NequIP-LR,0,3,5.0,500,1669,2138,123456,474756,2000,maximum number of epochs,16.5,best_model,2000,25.398,38.478,0.433,0.608,2000,25.398,0.433,,,,,
+3bpa_lr_0-3_rc3,3BPA,NequIP-LR,0,3,3.0,500,1669,2138,123456,474756,463,interrupted,3.3,best_model,462,35.955,54.370,0.878,1.194,462,35.955,0.878,,,,,stopped at epoch 463 by the job time limit or cancelled
+3bpa_lr_0-3_rc4,3BPA,NequIP-LR,0,3,4.0,500,1669,2138,123456,474756,2000,maximum number of epochs,14.9,best_model,1998,25.942,39.692,0.539,0.745,1998,25.942,0.539,,,,,
+3bpa_lr_0-3_repeat1,3BPA,NequIP-LR,0,3,5.0,500,1669,2138,123456,474756,2000,maximum number of epochs,13.9,best_model,2000,25.403,38.493,0.434,0.610,2000,25.403,0.434,,,,,
+3bpa_lr_0-4,3BPA,NequIP-LR,0,4,5.0,500,1669,2138,123456,737412,2000,maximum number of epochs,11.6,best_model,1999,22.375,35.024,0.362,0.518,1999,22.375,0.362,,,,,
+3bpa_lr_0-6,3BPA,NequIP-LR,0,6,5.0,500,1669,2138,123456,1262724,2000,maximum number of epochs,16.1,best_model,2000,22.163,35.623,0.369,0.570,2000,22.163,0.369,,,,,
+3bpa_lr_1-2,3BPA,NequIP-LR,1,2,5.0,500,1669,2138,123456,269956,2000,maximum number of epochs,12.9,best_model,1992,43.192,63.593,0.910,1.261,1992,43.192,0.910,,,,,
+3bpa_lr_1-3,3BPA,NequIP-LR,1,3,5.0,500,1669,2138,123456,508036,2000,maximum number of epochs,14.8,best_model,1999,26.092,39.625,0.450,0.656,1999,26.092,0.450,,,,,
+3bpa_lr_1-3_rc3,3BPA,NequIP-LR,1,3,3.0,500,1669,2138,123456,508036,2000,maximum number of epochs,9.9,best_model,1994,29.585,46.613,0.703,0.971,1994,29.585,0.703,,,,,
+3bpa_lr_1-3_rc4,3BPA,NequIP-LR,1,3,4.0,500,1669,2138,123456,508036,2000,maximum number of epochs,9.7,best_model,1998,25.675,39.079,0.508,0.691,1998,25.675,0.508,,,,,
+3bpa_lr_1-3_repeat1,3BPA,NequIP-LR,1,3,5.0,500,1669,2138,123456,508036,2000,maximum number of epochs,14.4,best_model,1999,26.114,39.673,0.451,0.658,1999,26.114,0.451,,,,,
+3bpa_lr_1-4,3BPA,NequIP-LR,1,4,5.0,500,1669,2138,123456,770692,2000,maximum number of epochs,11.4,best_model,1987,20.546,31.651,0.344,0.495,1987,20.546,0.344,,,,,
+3bpa_lr_1-5,3BPA,NequIP-LR,1,5,5.0,500,1669,2138,123456,1033348,2000,maximum number of epochs,18.6,best_model,1990,20.818,33.275,0.389,0.609,1990,20.818,0.389,,,,,
+3bpa_lr_1-5_rc3,3BPA,NequIP-LR,1,5,3.0,500,1669,2138,123456,1033348,2000,maximum number of epochs,21.4,best_model,2000,25.252,42.423,0.559,0.769,2000,25.252,0.559,,,,,
+3bpa_lr_1-5_rc4,3BPA,NequIP-LR,1,5,4.0,500,1669,2138,123456,1033348,1510,interrupted,17.8,best_model,1510,21.157,34.505,0.394,0.605,1510,21.157,0.394,,,,,stopped at epoch 1510 by the job time limit or cancelled
+3bpa_lr_1-5_repeat1,3BPA,NequIP-LR,1,5,5.0,500,1669,2138,123456,1033348,2000,maximum number of epochs,23.1,best_model,1999,20.928,33.434,0.396,0.615,1999,20.928,0.396,,,,,
+3bpa_lr_2-1,3BPA,NequIP-LR,2,1,5.0,500,1669,2138,123456,198276,2000,maximum number of epochs,8.1,best_model,1998,45.568,70.022,0.965,1.388,1998,45.568,0.965,,,,,
+3bpa_lr_2-2,3BPA,NequIP-LR,2,2,5.0,500,1669,2138,123456,368772,2000,maximum number of epochs,15.3,best_model,2000,41.338,61.445,0.812,1.222,2000,41.338,0.812,,,,,
+3bpa_lr_2-4,3BPA,NequIP-LR,2,4,5.0,500,1669,2138,123456,869508,1784,interrupted,18.4,best_model,1780,21.965,34.044,0.343,0.485,1780,21.965,0.343,,,,,stopped at epoch 1784 by the job time limit or cancelled
+3bpa_lr_3-0,3BPA,NequIP-LR,3,0,5.0,500,1669,2138,123456,280196,2000,maximum number of epochs,15.8,best_model,2000,28.576,44.291,0.480,0.657,2000,28.576,0.480,,,,,
+3bpa_lr_3-0_rc3,3BPA,NequIP-LR,3,0,3.0,500,1669,2138,123456,280196,2000,maximum number of epochs,8.6,best_model,1995,32.159,51.295,0.717,0.967,1995,32.159,0.717,,,,,
+3bpa_lr_3-0_rc4,3BPA,NequIP-LR,3,0,4.0,500,1669,2138,123456,280196,2000,maximum number of epochs,14.3,best_model,1998,27.582,43.488,0.472,0.657,1998,27.582,0.472,,,,,
+3bpa_lr_3-0_repeat1,3BPA,NequIP-LR,3,0,5.0,500,1669,2138,123456,280196,2000,maximum number of epochs,9.2,best_model,1999,28.582,44.288,0.503,0.684,1999,28.582,0.503,,,,,
+3bpa_lr_3-1,3BPA,NequIP-LR,3,1,5.0,500,1669,2138,123456,344196,2000,maximum number of epochs,15.4,best_model,1999,25.717,39.488,0.461,0.642,1999,25.717,0.461,,,,,
+3bpa_lr_3-3,3BPA,NequIP-LR,3,3,5.0,500,1669,2138,123456,1532292,2093,minimum learning rate,21.3,best_model,2020,30.943,47.197,0.546,0.826,2020,30.943,0.546,,,,,num_categories: 50; max_epochs: 10000000
+3bpa_lr_3-4,3BPA,NequIP-LR,3,4,5.0,500,1669,2138,123456,1015428,2000,maximum number of epochs,14.7,best_model,1993,23.783,36.813,0.392,0.584,1993,23.783,0.392,,,,,
+3bpa_lr_4-0,3BPA,NequIP-LR,4,0,5.0,500,1669,2138,123456,440452,2000,maximum number of epochs,19.3,best_model,1993,24.721,38.460,0.396,0.607,1993,24.721,0.396,,,,,
+3bpa_lr_4-0_rc3,3BPA,NequIP-LR,4,0,3.0,500,1669,2138,123456,440452,2000,maximum number of epochs,17.4,best_model,2000,28.101,46.641,0.638,0.846,2000,28.101,0.638,,,,,
+3bpa_lr_4-0_rc4,3BPA,NequIP-LR,4,0,4.0,500,1669,2138,123456,440452,2000,maximum number of epochs,17.1,best_model,2000,23.367,36.551,0.413,0.579,2000,23.367,0.413,,,,,
+3bpa_lr_4-0_repeat1,3BPA,NequIP-LR,4,0,5.0,500,1669,2138,123456,440452,2000,maximum number of epochs,11.3,best_model,1999,24.790,38.558,0.398,0.606,1999,24.790,0.398,,,,,
+3bpa_lr_4-2,3BPA,NequIP-LR,4,2,5.0,500,1669,2138,123456,1599428,4679,interrupted,47.9,best_model,4673,22.778,35.856,0.395,0.640,4673,22.778,0.395,,,,,stopped at epoch 4679 by the job time limit or cancelled; num_categories: 100; max_epochs: 10000000
+3bpa_lr_4-2_rc4,3BPA,NequIP-LR,4,2,4.0,500,1669,2138,123456,674948,2000,maximum number of epochs,13.2,best_model,1996,27.768,45.506,0.476,0.733,1996,27.768,0.476,,,,,
+3bpa_lr_4-4,3BPA,NequIP-LR,4,4,5.0,500,1669,2138,123456,1324324,2000,maximum number of epochs,17.6,best_model,1999,25.126,39.045,0.399,0.570,1999,25.126,0.399,,,,,num_categories: 15
+3bpa_lr_4-4_n100,3BPA,NequIP-LR,4,4,5.0,100,2069,2138,123456,1175684,2000,maximum number of epochs,12.4,best_model,1339,59.948,91.732,1.119,1.471,1339,59.948,1.119,,,,,
+3bpa_lr_4-4_n250,3BPA,NequIP-LR,4,4,5.0,250,1919,2138,123456,1175684,490,early stopping,4.2,best_model,440,41.307,62.616,0.774,1.086,440,41.307,0.774,,,,,
+3bpa_lr_4-4_n50,3BPA,NequIP-LR,4,4,5.0,50,2119,2138,123456,1175684,32,interrupted,0.3,best_model,32,137.304,200.769,3.084,3.905,32,137.304,3.084,,,,,stopped at epoch 32 by the job time limit or cancelled
+3bpa_lr_5-1,3BPA,NequIP-LR,5,1,5.0,500,1669,2138,123456,788868,4298,interrupted,48.0,best_model,4294,21.633,35.028,0.355,0.556,4294,21.633,0.355,,,,,stopped at epoch 4298 by the job time limit or cancelled; num_categories: 50; max_epochs: 10000000
+3bpa_lr_5-1_repeat1,3BPA,NequIP-LR,5,1,5.0,500,1669,2138,123456,664708,2000,maximum number of epochs,24.0,best_model,1999,28.345,47.670,0.472,0.733,1999,28.345,0.472,,,,,
+3bpa_lr_6-0,3BPA,NequIP-LR,6,0,5.0,500,1669,2138,123456,760964,2000,maximum number of epochs,25.5,best_model,1998,30.372,52.520,0.472,0.696,1998,30.372,0.472,,,,,
+3bpa_nequip_3,3BPA,NequIP,3,,5.0,500,1669,2138,123456,278680,2000,maximum number of epochs,6.0,best_model,1997,25.992,39.221,0.468,0.630,1997,25.992,0.468,,,,,
+3bpa_nequip_4,3BPA,NequIP,4,,5.0,500,1669,2138,123456,438936,2000,maximum number of epochs,8.9,best_model,1999,21.445,33.413,0.362,0.542,1999,21.445,0.362,,,,,
+3bpa_nequip_4_n100,3BPA,NequIP,4,,5.0,100,2069,2138,123456,438936,2000,maximum number of epochs,3.7,best_model,1999,43.640,68.147,0.869,1.189,1999,43.640,0.869,,,,,
+3bpa_nequip_4_n250,3BPA,NequIP,4,,5.0,250,1919,2138,123456,438936,1244,interrupted,3.6,best_model,1193,30.078,46.471,0.576,0.784,1193,30.078,0.576,,,,,stopped at epoch 1244 by the job time limit or cancelled
+3bpa_nequip_4_n50,3BPA,NequIP,4,,5.0,50,2119,2138,123456,438936,2000,maximum number of epochs,2.6,best_model,1999,61.117,94.233,1.109,1.531,1999,61.117,1.109,,,,,
+3bpa_nequip_4_repeat1,3BPA,NequIP,4,,5.0,500,1669,2138,123456,438936,2000,maximum number of epochs,6.3,best_model,1999,21.495,33.480,0.363,0.545,1999,21.495,0.363,,,,,
+3bpa_nequip_6,3BPA,NequIP,6,,5.0,500,1669,2138,123456,759448,2000,maximum number of epochs,14.6,best_model,1994,21.008,33.768,0.361,0.542,1994,21.008,0.361,,,,,
+3bpa_nequip_6_rc3,3BPA,NequIP,6,,3.0,500,1669,2138,123456,759448,2000,maximum number of epochs,9.8,best_model,2000,25.337,42.539,0.508,0.709,2000,25.337,0.508,,,,,
+3bpa_noqeq_0-4,3BPA,NequIP-NoQeQ,0,4,5.0,500,1669,2138,123456,737408,2000,maximum number of epochs,20.3,best_model,2000,22.479,34.759,0.388,0.554,2000,22.479,0.388,,,,,
+3bpa_noqeq_0-6,3BPA,NequIP-NoQeQ,0,6,5.0,500,1669,2138,123456,1262720,2000,maximum number of epochs,23.4,best_model,2000,24.490,40.143,0.389,0.582,2000,24.490,0.389,,,,,
+3bpa_noqeq_1-4,3BPA,NequIP-NoQeQ,1,4,5.0,500,1669,2138,123456,770688,2000,maximum number of epochs,20.9,best_model,1993,22.573,35.548,0.387,0.571,1993,22.573,0.387,,,,,
+3bpa_noqeq_1-5,3BPA,NequIP-NoQeQ,1,5,5.0,500,1669,2138,123456,1033344,2000,maximum number of epochs,23.7,best_model,1998,22.447,36.048,0.399,0.567,1998,22.447,0.399,,,,,
+3bpa_noqeq_2-4,3BPA,NequIP-NoQeQ,2,4,5.0,500,1669,2138,123456,869504,2000,maximum number of epochs,20.1,best_model,1980,22.167,35.082,0.375,0.596,1980,22.167,0.375,,,,,
+3bpa_noqeq_3-0,3BPA,NequIP-NoQeQ,3,0,5.0,500,1669,2138,123456,280192,2000,maximum number of epochs,15.8,best_model,1998,27.573,41.732,0.485,0.663,1998,27.573,0.485,,,,,
+3bpa_noqeq_3-3,3BPA,NequIP-NoQeQ,3,3,5.0,500,1669,2138,123456,752768,2000,maximum number of epochs,21.6,best_model,1975,25.272,39.745,0.449,0.631,1975,25.272,0.449,,,,,
+3bpa_noqeq_3-4,3BPA,NequIP-NoQeQ,3,4,5.0,500,1669,2138,123456,1015424,1865,interrupted,26.2,best_model,1865,22.480,36.016,0.368,0.528,1865,22.480,0.368,,,,,stopped at epoch 1865 by the job time limit or cancelled
+3bpa_noqeq_4-0,3BPA,NequIP-NoQeQ,4,0,5.0,500,1669,2138,123456,440448,2000,maximum number of epochs,19.1,best_model,2000,21.943,34.065,0.359,0.525,2000,21.943,0.359,,,,,
+3bpa_noqeq_4-2,3BPA,NequIP-NoQeQ,4,2,5.0,500,1669,2138,123456,674944,2000,maximum number of epochs,16.1,best_model,1998,20.843,32.813,0.362,0.541,1998,20.843,0.362,,,,,
+3bpa_noqeq_4-4,3BPA,NequIP-NoQeQ,4,4,5.0,500,1669,2138,123456,1324320,2000,maximum number of epochs,26.1,best_model,1999,20.877,32.608,0.357,0.519,1999,20.877,0.357,,,,,num_categories: 15
+3bpa_noqeq_4-4_n100,3BPA,NequIP-NoQeQ,4,4,5.0,100,2069,2138,123456,1175680,437,early stopping,2.7,best_model,387,49.906,76.893,0.952,1.273,387,49.906,0.952,,,,,
+3bpa_noqeq_4-4_n250,3BPA,NequIP-NoQeQ,4,4,5.0,250,1919,2138,123456,1175680,2000,maximum number of epochs,16.9,best_model,2000,28.933,45.429,0.486,0.660,2000,28.933,0.486,,,,,
+3bpa_noqeq_4-4_n50,3BPA,NequIP-NoQeQ,4,4,5.0,50,2119,2138,123456,1175680,2000,maximum number of epochs,10.8,best_model,2000,60.843,97.071,1.075,1.477,2000,60.843,1.075,,,,,
+3bpa_noqeq_6-0,3BPA,NequIP-NoQeQ,6,0,5.0,500,1669,2138,123456,760960,2000,maximum number of epochs,25.8,best_model,2000,21.282,33.862,0.365,0.550,2000,21.282,0.365,,,,,
+gete_lr_0-3,GeTe,NequIP-LR,0,3,5.0,1500,300,300,123456,533154,352,early stopping,4.9,best_model,1,240.489,309.417,4.952,6.012,1,240.489,4.952,,,,,validation loss was lowest in the first two epochs
+gete_lr_0-4,GeTe,NequIP-LR,0,4,5.0,1500,300,300,123456,826530,349,early stopping,6.8,best_model,1,235.404,302.733,5.610,6.391,1,235.404,5.610,,,,,validation loss was lowest in the first two epochs
+gete_lr_0-6,GeTe,NequIP-LR,0,6,5.0,1500,300,300,123456,1413282,233,early stopping,7.1,best_model,1,237.222,305.544,8.113,9.270,1,237.222,8.113,,,,,validation loss was lowest in the first two epochs
+gete_lr_1-2,GeTe,NequIP-LR,1,2,5.0,1500,300,300,123456,294562,234,early stopping,2.8,best_model,2,239.902,308.437,4.211,4.817,2,239.902,4.211,,,,,validation loss was lowest in the first two epochs
+gete_lr_1-3,GeTe,NequIP-LR,1,3,5.0,1500,300,300,123456,560290,291,early stopping,4.6,best_model,1,234.726,302.250,5.534,6.465,1,234.726,5.534,,,,,validation loss was lowest in the first two epochs
+gete_lr_1-5,GeTe,NequIP-LR,1,5,5.0,1500,300,300,123456,1147042,554,early stopping,15.0,best_model,1,239.919,308.358,4.154,5.153,1,239.919,4.154,,,,,validation loss was lowest in the first two epochs
+gete_lr_2-1,GeTe,NequIP-LR,2,1,5.0,1500,300,300,123456,187042,490,early stopping,5.8,best_model,2,248.517,319.624,6.854,8.014,2,248.517,6.854,,,,,validation loss was lowest in the first two epochs
+gete_lr_2-2,GeTe,NequIP-LR,2,2,5.0,1500,300,300,123456,379042,206,early stopping,3.0,best_model,2,240.003,308.334,4.466,5.178,2,240.003,4.466,,,,,validation loss was lowest in the first two epochs
+gete_lr_2-4,GeTe,NequIP-LR,2,4,5.0,1500,300,300,123456,938146,617,early stopping,14.8,best_model,1,240.239,309.743,5.498,6.523,1,240.239,5.498,,,,,validation loss was lowest in the first two epochs
+gete_lr_3-0,GeTe,NequIP-LR,3,0,5.0,1500,300,300,123456,241314,510,early stopping,8.7,best_model,1,239.138,307.389,9.451,10.223,1,239.138,9.451,,,,,validation loss was lowest in the first two epochs
+gete_lr_3-1,GeTe,NequIP-LR,3,1,5.0,1500,300,300,123456,314530,297,early stopping,4.8,best_model,1,244.057,312.832,7.280,8.557,1,244.057,7.280,,,,,validation loss was lowest in the first two epochs
+gete_lr_3-3,GeTe,NequIP-LR,3,3,5.0,1500,300,300,123456,772258,451,early stopping,10.4,best_model,1,240.758,309.157,6.482,7.668,1,240.758,6.482,,,,,validation loss was lowest in the first two epochs
+gete_lr_4-0,GeTe,NequIP-LR,4,0,5.0,1500,300,300,123456,381090,107,early stopping,2.4,best_model,1,245.988,315.849,5.630,6.695,1,245.988,5.630,,,,,validation loss was lowest in the first two epochs
+gete_lr_4-2,GeTe,NequIP-LR,4,2,5.0,1500,300,300,123456,646306,404,early stopping,9.8,best_model,1,237.218,304.849,6.874,8.099,1,237.218,6.874,,,,,validation loss was lowest in the first two epochs
+gete_lr_4-4,GeTe,NequIP-LR,4,4,5.0,1500,300,300,123456,1205410,312,early stopping,10.6,best_model,1,239.832,307.388,9.389,10.439,1,239.832,9.389,,,,,validation loss was lowest in the first two epochs
+gete_lr_5-1,GeTe,NequIP-LR,5,1,5.0,1500,300,300,123456,594082,140,early stopping,3.7,best_model,2,237.782,305.425,4.039,4.694,2,237.782,4.039,,,,,validation loss was lowest in the first two epochs
+gete_lr_6-0,GeTe,NequIP-LR,6,0,5.0,1500,300,300,123456,660642,127,early stopping,4.2,best_model,2,241.469,311.663,6.911,7.909,2,241.469,6.911,,,,,validation loss was lowest in the first two epochs
+gete_nequip_3,GeTe,NequIP,3,,5.0,1500,300,300,123456,239704,374,early stopping,3.4,best_model,2,251.329,321.853,3.463,3.954,2,251.329,3.463,,,,,validation loss was lowest in the first two epochs
+gete_nequip_4,GeTe,NequIP,4,,5.0,1500,300,300,123456,379480,271,early stopping,3.9,best_model,2,245.926,315.633,7.027,7.895,2,245.926,7.027,,,,,validation loss was lowest in the first two epochs
+gete_nequip_6,GeTe,NequIP,6,,5.0,1500,300,300,123456,659032,388,early stopping,9.6,best_model,1,242.527,310.976,5.446,6.452,1,242.527,5.446,,,,,validation loss was lowest in the first two epochs
+gete_noqeq_1-5,GeTe,NequIP-NoQeQ,1,5,5.0,1500,300,300,123456,1147040,355,early stopping,9.3,best_model,1,234.875,303.663,5.729,6.896,1,234.875,5.729,,,,,validation loss was lowest in the first two epochs
+gete_noqeq_2-4,GeTe,NequIP-NoQeQ,2,4,5.0,1500,300,300,123456,938144,252,early stopping,6.1,best_model,2,241.533,310.759,3.059,4.073,2,241.533,3.059,,,,,validation loss was lowest in the first two epochs
+gete_noqeq_3-0,GeTe,NequIP-NoQeQ,3,0,5.0,1500,300,300,123456,241312,466,early stopping,6.1,best_model,1,262.856,336.113,4.171,4.886,1,262.856,4.171,,,,,validation loss was lowest in the first two epochs
+gete_noqeq_3-3,GeTe,NequIP-NoQeQ,3,3,5.0,1500,300,300,123456,772256,295,early stopping,4.9,best_model,2,239.563,307.358,4.577,5.581,2,239.563,4.577,,,,,validation loss was lowest in the first two epochs
+gete_noqeq_4-0,GeTe,NequIP-NoQeQ,4,0,5.0,1500,300,300,123456,381088,232,early stopping,4.2,best_model,1,258.179,330.260,6.051,7.259,1,258.179,6.051,,,,,validation loss was lowest in the first two epochs
+gete_noqeq_4-2,GeTe,NequIP-NoQeQ,4,2,5.0,1500,300,300,123456,646304,106,early stopping,2.6,best_model,1,241.257,309.315,4.169,5.098,1,241.257,4.169,,,,,validation loss was lowest in the first two epochs
+gete_noqeq_4-4,GeTe,NequIP-NoQeQ,4,4,5.0,1500,300,300,123456,1205408,496,early stopping,16.1,best_model,2,240.923,309.872,5.472,6.611,2,240.923,5.472,,,,,validation loss was lowest in the first two epochs
+gete_noqeq_5-1,GeTe,NequIP-NoQeQ,5,1,5.0,1500,300,300,123456,594080,267,early stopping,4.9,best_model,1,244.289,313.715,6.155,7.303,1,244.289,6.155,,,,,validation loss was lowest in the first two epochs
+gete_noqeq_6-0,GeTe,NequIP-NoQeQ,6,0,5.0,1500,300,300,123456,660640,259,early stopping,7.5,best_model,1,252.181,323.151,3.098,4.036,1,252.181,3.098,,,,,validation loss was lowest in the first two epochs
+mapi_lr_0-3,MAPI-1000K,NequIP-LR,0,3,5.0,350,100,50,123,591717,230,early stopping,0.8,last_model,230,56.975,96.887,5.899,7.106,202,58.681,6.089,59.601,56.975,5.899,58.046,
+mapi_lr_0-4,MAPI-1000K,NequIP-LR,0,4,5.0,350,100,50,123,1064453,213,early stopping,1.1,last_model,213,51.504,89.337,5.601,6.634,28,97.778,11.767,99.664,51.504,5.601,53.547,num_categories: 20
+mapi_lr_0-6,MAPI-1000K,NequIP-LR,0,6,5.0,350,100,50,123,1815045,163,early stopping,1.2,last_model,163,44.723,79.249,5.265,6.226,74,59.281,6.935,62.005,44.723,5.265,47.311,num_categories: 20
+mapi_lr_1-2,MAPI-1000K,NequIP-LR,1,2,5.0,350,100,50,123,386053,534,early stopping,1.6,best_model,533,61.835,101.860,5.856,7.053,533,61.835,5.856,64.057,61.835,5.861,64.073,num_categories: 20
+mapi_lr_1-3,MAPI-1000K,NequIP-LR,1,3,5.0,350,100,50,123,628069,339,early stopping,1.3,best_model,339,51.466,91.768,5.200,6.041,339,51.466,5.200,52.890,51.466,5.200,52.890,
+mapi_lr_1-4,MAPI-1000K,NequIP-LR,1,4,5.0,350,100,50,123,952165,3,interrupted,0.0,best_model,2,240.606,384.714,26.300,32.493,2,240.606,26.300,255.370,240.606,26.300,255.370,"cancelled at epoch 3, not a converged model"
+mapi_lr_1-5,MAPI-1000K,NequIP-LR,1,5,5.0,350,100,50,123,1276261,219,early stopping,1.3,last_model,219,51.547,99.258,6.859,7.920,84,70.449,8.951,73.777,51.547,6.859,54.742,
+mapi_lr_1-5_repeat1,MAPI-1000K,NequIP-LR,1,5,5.0,350,100,50,123,1276261,219,early stopping,1.6,best_model,84,70.449,124.761,8.951,10.297,84,70.449,8.951,73.777,,,,only the saved model is available
+mapi_lr_2-2,MAPI-1000K,NequIP-LR,2,2,5.0,350,100,50,123,492037,882,early stopping,2.9,last_model,882,53.856,92.464,4.417,5.460,875,53.880,4.433,55.959,53.856,4.417,55.888,num_categories: 20
+mapi_lr_2-4,MAPI-1000K,NequIP-LR,2,4,5.0,350,100,50,123,1058149,149,early stopping,0.8,last_model,149,60.903,108.335,4.976,6.207,36,101.357,12.089,103.147,60.903,4.976,64.373,
+mapi_lr_2-4_repeat1,MAPI-1000K,NequIP-LR,2,4,5.0,350,100,50,123,1206789,360,early stopping,2.2,best_model,352,42.153,79.786,4.202,5.405,352,42.153,4.202,44.818,,,,only the saved model is available; num_categories: 20
+mapi_lr_3-0,MAPI-1000K,NequIP-LR,3,0,5.0,350,100,50,123,299877,299,early stopping,1.1,last_model,299,60.390,106.291,6.373,7.747,111,72.783,9.388,75.900,60.390,6.373,63.569,
+mapi_lr_3-0_rc3,MAPI-1000K,NequIP-LR,3,0,3.0,350,100,50,123,300037,480,early stopping,1.6,last_model,480,146.880,237.812,10.968,16.617,207,151.182,11.632,155.125,146.880,10.968,151.145,num_categories: 20
+mapi_lr_3-0_rc4,MAPI-1000K,NequIP-LR,3,0,4.0,350,100,50,123,300037,1500,maximum number of epochs,5.1,last_model,1500,53.471,95.187,4.921,5.991,1499,53.500,4.915,56.284,53.471,4.921,56.272,num_categories: 20
+mapi_lr_3-0_repeat1,MAPI-1000K,NequIP-LR,3,0,5.0,350,100,50,123,299877,299,early stopping,1.1,last_model,299,60.390,106.291,6.373,7.747,111,72.782,9.389,75.899,60.390,6.373,63.569,
+mapi_lr_3-1,MAPI-1000K,NequIP-LR,3,1,5.0,350,100,50,123,397829,452,early stopping,1.9,last_model,452,55.026,95.903,7.205,8.350,403,55.685,7.382,58.792,55.026,7.205,58.095,num_categories: 20
+mapi_lr_3-3,MAPI-1000K,NequIP-LR,3,3,5.0,350,100,50,123,616357,398,early stopping,2.2,last_model,398,46.595,78.585,4.045,4.789,256,51.342,4.688,54.616,46.595,4.045,49.877,num_categories: 1; max_epochs: 100000
+mapi_lr_4-0,MAPI-1000K,NequIP-LR,4,0,5.0,350,100,50,123,470373,57,early stopping,0.3,best_model,7,184.149,299.831,21.883,27.320,7,184.149,21.883,195.638,632.033,39.097,645.158,
+mapi_lr_4-0_rc3,MAPI-1000K,NequIP-LR,4,0,3.0,350,100,50,123,470533,627,early stopping,2.6,last_model,627,146.763,241.776,11.547,17.021,44,172.575,19.605,176.219,146.763,11.547,152.648,num_categories: 20
+mapi_lr_4-0_rc4,MAPI-1000K,NequIP-LR,4,0,4.0,350,100,50,123,470533,198,early stopping,0.9,last_model,198,64.687,121.523,9.070,10.723,85,77.912,11.524,83.426,64.687,9.070,70.171,num_categories: 20
+mapi_lr_4-0_repeat1,MAPI-1000K,NequIP-LR,4,0,5.0,350,100,50,123,470373,57,early stopping,0.3,best_model,7,184.149,299.831,21.883,27.320,7,184.149,21.883,195.638,632.127,39.111,645.254,
+mapi_lr_4-2,MAPI-1000K,NequIP-LR,4,2,5.0,350,100,50,123,766309,307,early stopping,1.7,last_model,307,44.167,86.261,5.810,6.787,227,46.742,6.370,49.843,44.167,5.810,47.345,
+mapi_lr_4-2_rc3,MAPI-1000K,NequIP-LR,4,2,3.0,350,100,50,123,817669,311,early stopping,1.3,best_model,134,138.675,226.074,12.263,17.296,134,138.675,12.263,144.296,139.786,10.964,146.187,num_categories: 20
+mapi_lr_4-2_rc4,MAPI-1000K,NequIP-LR,4,2,4.0,350,100,50,123,817669,1120,early stopping,6.0,last_model,1120,53.691,111.557,5.700,6.724,1117,53.708,5.708,59.378,53.691,5.700,59.365,num_categories: 20
+mapi_lr_4-4,MAPI-1000K,NequIP-LR,4,4,5.0,350,100,50,123,1383781,222,early stopping,1.7,last_model,222,42.039,87.941,6.477,7.877,157,45.388,7.764,48.407,42.039,6.477,44.971,
+mapi_lr_4-4_n100,MAPI-1000K,NequIP-LR,4,4,5.0,100,350,50,123,1383781,201,early stopping,0.8,last_model,201,75.097,176.947,10.517,13.156,154,76.884,11.534,81.667,75.097,10.517,80.236,
+mapi_lr_4-4_n200,MAPI-1000K,NequIP-LR,4,4,5.0,200,250,50,123,1383781,234,early stopping,1.2,last_model,234,54.682,119.726,9.243,11.261,225,54.733,8.529,60.735,54.682,9.243,60.648,
+mapi_lr_4-4_n50,MAPI-1000K,NequIP-LR,4,4,5.0,50,400,50,123,1383781,193,early stopping,0.6,last_model,193,108.218,230.602,14.035,17.453,32,177.077,26.535,192.252,108.218,14.035,119.424,
+mapi_lr_5-1,MAPI-1000K,NequIP-LR,5,1,5.0,350,100,50,123,723301,494,early stopping,3.3,last_model,494,38.983,79.442,5.108,6.110,416,40.456,5.832,43.756,38.983,5.108,42.316,
+mapi_lr_5-1_repeat1,MAPI-1000K,NequIP-LR,5,1,5.0,350,100,50,123,738821,965,early stopping,4.2,best_model,965,36.346,85.771,3.490,4.303,965,36.346,3.490,39.890,,,,only the saved model is available; num_categories: 20
+mapi_lr_6-0,MAPI-1000K,NequIP-LR,6,0,5.0,350,100,50,123,811365,813,early stopping,6.0,best_model,756,133.239,228.623,19.675,24.175,756,133.239,19.675,144.069,678.877,41.568,691.253,
+mapi_nequip_3,MAPI-1000K,NequIP,3,,5.0,350,100,50,123,298168,732,early stopping,6.5,last_model,732,45.790,88.777,4.025,4.807,82,64.943,7.425,67.892,45.790,4.025,49.412,
+mapi_nequip_4,MAPI-1000K,NequIP,4,,5.0,350,100,50,123,468664,769,early stopping,10.3,last_model,769,37.878,72.942,3.827,4.715,8,126.037,15.808,127.935,37.878,3.827,41.093,
+mapi_nequip_4_n100,MAPI-1000K,NequIP,4,,5.0,100,350,50,123,468664,376,early stopping,1.6,last_model,376,63.363,150.063,5.509,7.298,161,69.073,7.430,73.892,63.363,5.509,68.155,
+mapi_nequip_4_n200,MAPI-1000K,NequIP,4,,5.0,200,250,50,123,468664,677,early stopping,5.2,last_model,677,42.985,98.052,2.379,3.289,677,42.985,2.379,47.545,42.985,2.379,47.545,
+mapi_nequip_4_n50,MAPI-1000K,NequIP,4,,5.0,50,400,50,123,468664,550,early stopping,1.5,last_model,550,88.350,189.525,7.984,10.617,46,110.449,14.776,118.420,88.350,7.984,96.995,
+mapi_nequip_6,MAPI-1000K,NequIP,6,,5.0,350,100,50,123,809656,399,early stopping,8.8,last_model,399,32.559,69.402,2.641,3.264,6,129.923,15.357,131.883,32.559,2.641,35.754,
+mapi_noqeq_0-4,MAPI-1000K,NequIP-NoQeQ,0,4,5.0,350,100,50,123,915808,1258,early stopping,6.3,last_model,1258,38.491,78.974,3.000,3.621,1255,38.502,3.011,41.359,38.491,3.000,41.337,
+mapi_noqeq_1-4,MAPI-1000K,NequIP-NoQeQ,1,4,5.0,350,100,50,123,952160,237,early stopping,1.2,last_model,237,58.409,98.690,5.954,6.973,12,149.239,20.316,153.211,58.409,5.954,61.565,
+mapi_noqeq_1-5,MAPI-1000K,NequIP-NoQeQ,1,5,5.0,350,100,50,123,4673536,748,early stopping,6.2,last_model,748,101.699,170.179,14.987,17.748,10,203.602,23.423,212.052,101.699,14.987,109.564,num_categories: 100
+mapi_noqeq_2-4,MAPI-1000K,NequIP-NoQeQ,2,4,5.0,350,100,50,123,1206784,313,early stopping,1.7,last_model,313,53.760,97.517,5.232,6.203,205,58.869,5.830,63.699,53.760,5.232,58.126,num_categories: 20
+mapi_noqeq_3-0,MAPI-1000K,NequIP-NoQeQ,3,0,5.0,350,100,50,123,299872,1064,early stopping,3.2,last_model,1064,45.048,82.994,3.638,4.553,1060,45.084,3.634,47.694,45.048,3.638,47.680,
+mapi_noqeq_3-3,MAPI-1000K,NequIP-NoQeQ,3,3,5.0,350,100,50,123,889184,271,early stopping,1.9,last_model,271,44.167,79.639,4.376,5.357,186,48.241,5.352,51.674,44.167,4.376,47.669,
+mapi_noqeq_3-4,MAPI-1000K,NequIP-NoQeQ,3,4,5.0,350,100,50,123,1213280,167,early stopping,1.2,last_model,167,45.911,86.852,5.801,6.810,23,87.894,11.865,91.256,45.911,5.801,50.542,
+mapi_noqeq_4-0,MAPI-1000K,NequIP-NoQeQ,4,0,5.0,350,100,50,123,470368,836,early stopping,3.5,best_model,836,35.357,69.316,2.673,3.503,836,35.357,2.673,39.097,35.357,2.673,39.097,
+mapi_noqeq_4-2,MAPI-1000K,NequIP-NoQeQ,4,2,5.0,350,100,50,123,817664,765,early stopping,4.6,last_model,765,33.452,69.162,2.764,3.496,765,33.452,2.764,35.952,33.452,2.764,35.952,num_categories: 20
+mapi_noqeq_4-4,MAPI-1000K,NequIP-NoQeQ,4,4,5.0,350,100,50,123,1383776,658,early stopping,5.1,last_model,658,32.616,67.784,2.483,3.329,656,32.634,2.488,37.187,32.616,2.483,37.178,
+mapi_noqeq_4-4_n50,MAPI-1000K,NequIP-NoQeQ,4,4,5.0,50,400,50,123,1383776,305,early stopping,0.9,last_model,305,92.125,213.657,7.985,10.185,262,93.891,8.327,99.269,92.125,7.985,98.375,
+mapi_noqeq_5-1,MAPI-1000K,NequIP-NoQeQ,5,1,5.0,350,100,50,123,738816,354,early stopping,2.1,last_model,354,39.984,75.139,4.092,5.068,18,92.711,10.653,94.076,39.984,4.092,42.651,num_categories: 20
+mapi_noqeq_6-0,MAPI-1000K,NequIP-NoQeQ,6,0,5.0,350,100,50,123,811360,217,early stopping,1.4,last_model,217,43.219,81.850,5.747,6.803,16,114.932,18.470,117.524,43.219,5.747,46.620,

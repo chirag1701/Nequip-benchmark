@@ -1,0 +1,7 @@
+run,frames,force_mae_published,force_mae_corrected
+3bpa_lr_4-4,50,28.3,456.1
+3bpa_noqeq_4-4,50,22.2,552.6
+gete_lr_4-4,50,240.0,522.7
+gete_noqeq_4-4,50,241.1,288.5
+mapi_lr_4-4,50,45.4,649.2
+mapi_noqeq_4-4,50,32.6,70.7

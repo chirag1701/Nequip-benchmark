@@ -1,0 +1,11 @@
+run,weights,start_frame,temperature_K,timestep_fs,target_ps,simulated_ps,outcome,reason,seed
+3bpa_nequip_4_repeat1,best_model,last,600,0.5,50,50.0,completed,,1234
+3bpa_lr_1-5,best_model,last,600,0.5,50,50.0,completed,,1234
+3bpa_noqeq_4-4,best_model,last,600,0.5,50,50.0,completed,,1234
+gete_nequip_6,best_model,last,1000,2.0,50,5.8,failed,distance 0.56 A (Te114-Te168),1234
+gete_lr_3-0,best_model,last,1000,2.0,50,0.86,failed,distance 0.60 A (Te57-Te58),1234
+gete_noqeq_1-5,best_model,last,1000,2.0,50,31.32,failed,distance 0.63 A (Ge11-Ge36),1234
+mapi_lr_4-4,best_model,first,1000,0.5,50,5.23,failed,force 86.8 eV/A,1234
+mapi_noqeq_4-4,best_model,first,1000,0.5,50,5.79,failed,force 61.5 eV/A,1234
+mapi_lr_4-4,best_model,first,500,0.5,50,41.45,failed,distance 0.66 A (Pb0-Pb2),1234
+mapi_noqeq_4-4,best_model,first,500,0.5,50,50.0,completed,,1234

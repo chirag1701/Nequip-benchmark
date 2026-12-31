@@ -1,0 +1,4 @@
+dataset,zero_force_mae,train_mean_energy_mae,test_mean_energy_mae
+3BPA,997.7,36.43,9.17
+GeTe,363.2,43.8,3.3
+MAPI-1000K,679.7,41.59,45.35

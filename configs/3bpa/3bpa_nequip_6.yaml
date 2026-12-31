@@ -1,0 +1,109 @@
+# NequIP, 6 layers, 3BPA
+
+# Run
+root: runs
+run_name: 3bpa_nequip_6
+seed: 123456
+dataset_seed: 123456
+append: true
+default_dtype: float32
+allow_tf32: true
+
+# Model
+model_builders:
+  - SimpleIrrepsConfig
+  - EnergyModel
+  - PerSpeciesRescale
+  - ForceOutput
+  - RescaleEnergyEtc
+r_max: 5.0
+num_layers: 6
+l_max: 2
+parity: true
+num_features: 32
+nonlinearity_type: gate
+resnet: false
+nonlinearity_scalars:
+  e: silu
+  o: tanh
+nonlinearity_gates:
+  e: silu
+  o: tanh
+num_basis: 8
+BesselBasis_trainable: true
+PolynomialCutoff_p: 6
+invariant_layers: 3
+invariant_neurons: 64
+avg_num_neighbors: 16.717037200927734
+use_sc: true
+
+# Data
+dataset: npz
+dataset_file_name: data/3bpa.npz
+npz_fixed_field_keys:
+  - cell
+  - pbc
+  - atomic_numbers
+key_mapping:
+  atomic_numbers: atomic_numbers
+  energy: total_energy
+  forces: forces
+  pos: pos
+chemical_symbol_to_type:
+  C: 1
+  H: 0
+  N: 2
+  O: 3
+n_train: 500
+n_val: 1669
+train_val_split: sequential
+shuffle: false
+
+# Training
+batch_size: 5
+validation_batch_size: 128
+max_epochs: 2000
+learning_rate: 0.005
+loss_coeffs:
+  forces: 1.0
+  total_energy:
+    - 1.0
+    - PerAtomMSELoss
+metrics_key: validation_loss
+use_ema: true
+ema_decay: 0.99
+ema_use_num_updates: true
+report_init_validation: true
+early_stopping_patiences:
+  validation_loss: 50
+early_stopping_lower_bounds:
+  LR: 1.0e-06
+optimizer_name: Adam
+optimizer_amsgrad: true
+optimizer_betas:
+  - 0.9
+  - 0.999
+optimizer_eps: 1.0e-08
+optimizer_weight_decay: 0.0
+max_gradient_norm: .inf
+lr_scheduler_name: ReduceLROnPlateau
+lr_scheduler_patience: 30
+lr_scheduler_factor: 0.8
+
+# Logging
+wandb: false
+verbose: info
+log_batch_freq: 10
+log_epoch_freq: 1
+save_checkpoint_freq: -1
+save_ema_checkpoint_freq: -1
+metrics_components:
+  - - forces
+    - mae
+  - - forces
+    - rmse
+  - - total_energy
+    - mae
+  - - total_energy
+    - mae
+    - PerAtom: true

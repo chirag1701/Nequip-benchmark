@@ -1,0 +1,30 @@
+# Python
+__pycache__/
+*.pyc
+.ipynb_checkpoints/
+
+# environments made by environment/install.sh
+/environment/*/
+
+# downloads from the release
+*.zip
+*.part
+/results/predictions/
+/checkpoints/*
+!/checkpoints/README.md
+!/checkpoints/3bpa_nequip_4/
+!/checkpoints/3bpa_lr_4-4/
+!/checkpoints/3bpa_noqeq_4-4/
+!/checkpoints/gete_nequip_4/
+!/checkpoints/gete_lr_4-4/
+!/checkpoints/gete_noqeq_4-4/
+!/checkpoints/mapi_nequip_4/
+!/checkpoints/mapi_lr_4-4/
+!/checkpoints/mapi_noqeq_4-4/
+
+# new trainings and simulations
+/runs/
+/wandb/
+/md/
+/md_*/
+slurm-*.out

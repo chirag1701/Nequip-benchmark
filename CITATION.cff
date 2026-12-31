@@ -10,6 +10,9 @@ authors:
   - family-names: Sindhwani
     given-names: Chirag
     affiliation: Indian Institute of Technology (BHU) Varanasi
+  - family-names: Ahmad
+    given-names: Zeeshan
+    affiliation: Department of Mechanical Engineering, Texas Tech University
 keywords:
   - machine learning interatomic potentials
   - equivariant neural networks

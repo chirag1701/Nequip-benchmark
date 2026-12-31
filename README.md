@@ -1,4 +1,4 @@
-# NequIP charge benchmark
+# NequIP-charge benchmark
 
 How much do charges help an equivariant interatomic potential, and where should its layers go?
 

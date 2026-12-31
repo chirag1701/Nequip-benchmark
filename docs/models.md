@@ -48,7 +48,9 @@ Two limits are useful for reading the results:
 
 The network gives one number ε<sub>i</sub> for each atom. The energy is
 
-$$E = \sum_i (\sigma\,\varepsilon_i + \mu),$$
+```math
+E = \sum_i (\sigma\,\varepsilon_i + \mu),
+```
 
 where σ is the root mean square force and μ the mean energy per atom of the training set. The forces are the negative
 gradient of E. This holds for all three models. The charge models add an electrostatic energy to E.
@@ -57,7 +59,9 @@ gradient of E. This holds for all three models. The charge models add an electro
 
 Both charge models turn the charge of an atom into K numbers before the energy network:
 
-$$g_k(q_i) = \exp\left[-\frac{(q_i - c_k)^2}{w^2}\right], \qquad w = \frac{q_\mathrm{max}-q_\mathrm{min}}{K}.$$
+```math
+g_k(q_i) = \exp\left[-\frac{(q_i - c_k)^2}{w^2}\right], \qquad w = \frac{q_\mathrm{max}-q_\mathrm{min}}{K}.
+```
 
 The centres c<sub>k</sub> are evenly spaced from q<sub>min</sub> to q<sub>max</sub>. These numbers are appended to the
 one-hot vector of the element. K is `num_categories` in the configuration. The usual settings are K = 10 between −0.5
@@ -68,7 +72,9 @@ and 0.5 e for 3BPA, and K = 15 between −1 and 1 e for GeTe and MAPI. The excep
 
 Each charge is a Gaussian with the covalent radius of its element as its width. The energy of a set of charges is
 
-$$E_\mathrm{ES} = \tfrac{1}{2}\sum_{ij} q_i\,A_{ij}\,q_j,$$
+```math
+E_\mathrm{ES} = \tfrac{1}{2}\sum_{ij} q_i\,A_{ij}\,q_j,
+```
 
 where A is computed with an Ewald sum that includes the periodic images and the interaction of each charge with itself.
 
@@ -77,11 +83,15 @@ where A is computed with an Ewald sum that includes the periodic images and the 
 A linear layer turns the output of the charge network into an electronegativity χ<sub>i</sub>. Each element also has a
 trainable hardness J = h², which is added to the diagonal of A. The charges minimise
 
-$$\sum_i \chi_i q_i + \tfrac{1}{2}\sum_{ij} q_i\,(A_{ij} + \delta_{ij} J_i)\,q_j \qquad \text{with} \qquad \sum_i q_i = Q.$$
+```math
+\sum_i \chi_i q_i + \tfrac{1}{2}\sum_{ij} q_i\,(A_{ij} + \delta_{ij} J_i)\,q_j \qquad \text{with} \qquad \sum_i q_i = Q.
+```
 
 The solution comes from one linear system, in which λ keeps the total charge at Q:
 
-$$\begin{pmatrix} A + J & 1 \\ 1^\mathsf{T} & 0 \end{pmatrix}\begin{pmatrix} q \\ \lambda \end{pmatrix} = \begin{pmatrix} -\chi \\ Q \end{pmatrix}.$$
+```math
+\begin{pmatrix} A + J & 1 \\ 1^\mathsf{T} & 0 \end{pmatrix}\begin{pmatrix} q \\ \lambda \end{pmatrix} = \begin{pmatrix} -\chi \\ Q \end{pmatrix}.
+```
 
 Q is zero for all datasets here. The minimum of the expression above should be added to the energy. The code used for
 these runs adds only the second term; see [known_issues.md](known_issues.md#charge-equilibration-energy).
@@ -98,13 +108,17 @@ net charge of every model.
 The Ewald sum in this code leaves out almost all lattice vectors, so every element of A between two different atoms is
 zero. Only the diagonal remains:
 
-$$A_{ii} = \frac{e^2}{4\pi\varepsilon_0}\left(\frac{1}{\sqrt{\pi}\,r_i} - \sqrt{\frac{2}{\pi}}\,\frac{1}{\eta}\right), \qquad \eta = \frac{(V^2/N)^{1/6}}{\sqrt{2\pi}},$$
+```math
+A_{ii} = \frac{e^2}{4\pi\varepsilon_0}\left(\frac{1}{\sqrt{\pi}\,r_i} - \sqrt{\frac{2}{\pi}}\,\frac{1}{\eta}\right), \qquad \eta = \frac{(V^2/N)^{1/6}}{\sqrt{2\pi}},
+```
 
 with the covalent radius r<sub>i</sub>, the cell volume V and the number of atoms N. This changes the models as follows.
 
 **NequIP-LR.** The linear system can be solved by hand:
 
-$$q_i = -\frac{\chi_i + \lambda}{A_{ii} + J_i}, \qquad \lambda = -\frac{Q + \sum_j \chi_j/(A_{jj}+J_j)}{\sum_j 1/(A_{jj}+J_j)}.$$
+```math
+q_i = -\frac{\chi_i + \lambda}{A_{ii} + J_i}, \qquad \lambda = -\frac{Q + \sum_j \chi_j/(A_{jj}+J_j)}{\sum_j 1/(A_{jj}+J_j)}.
+```
 
 The charge of an atom depends on its own surroundings and on one number, λ, that is shared by the whole cell. λ is the
 only path by which distant atoms influence each other, and it does not depend on where those atoms are.

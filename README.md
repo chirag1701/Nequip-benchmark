@@ -112,8 +112,10 @@ If you use this repository, please cite it (see [`CITATION.cff`](CITATION.cff)) 
 The models were trained on Lonestar6 at the Texas Advanced Computing Center (TACC). The charge models were developed by
 the [Ahmad research group](https://github.com/ahmad-research-group).
 
-## Author
+## Author and license
 
 Chirag Sindhwani, Indian Institute of Technology (BHU) Varanasi
 
-The code is released under the [MIT License](LICENSE). The datasets stay under their original terms.
+The scripts, documentation, figures, results and trained models are released under the [MIT License](LICENSE). The datasets
+stay under their [original terms](docs/datasets.md#terms-of-use). The files in `patches/` contain parts of NequIP and
+nequip-charge (MIT License, Copyright (c) 2021 The President and Fellows of Harvard College).

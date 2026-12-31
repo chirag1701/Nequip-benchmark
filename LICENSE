@@ -19,14 +19,3 @@ AUTHORS OR COPYRIGHT HOLDERS BE LIABLE FOR ANY CLAIM, DAMAGES OR OTHER
 LIABILITY, WHETHER IN AN ACTION OF CONTRACT, TORT OR OTHERWISE, ARISING FROM,
 OUT OF OR IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN THE
 SOFTWARE.
-
--------------------------------------------------------------------------------
-
-This license covers the scripts, configurations, documentation, figures, result
-tables and trained models of this repository. It does not cover:
-
-- the datasets in data/, which were made by others and stay under their original
-  terms (see docs/datasets.md);
-- the files in patches/, which contain parts of NequIP and nequip-charge and
-  stay under the license of those projects: MIT License, Copyright (c) 2021 The
-  President and Fellows of Harvard College.

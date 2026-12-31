@@ -1,0 +1,18 @@
+cff-version: 1.2.0
+message: If you use the models, data or results of this repository, please cite it as below.
+type: dataset
+title: "NequIP benchmark: atomic charges in equivariant interatomic potentials"
+version: "1.0"
+date-released: "2026-12-31"
+license: MIT
+repository-code: https://github.com/chirag1701/nequip-benchmark
+authors:
+  - family-names: Sindhwani
+    given-names: Chirag
+    affiliation: Indian Institute of Technology (BHU) Varanasi
+keywords:
+  - machine learning interatomic potentials
+  - equivariant neural networks
+  - NequIP
+  - charge equilibration
+  - molecular dynamics

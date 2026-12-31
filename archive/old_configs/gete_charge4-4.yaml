@@ -1,5 +1,6 @@
+
 # general
-root: resultsG0/charge_project
+root: resultsG4-4/charge_project
 run_name: GeTe
 seed: 123456
 dataset_seed: 123456
@@ -17,8 +18,8 @@ model_builders:
 
 # cutoffs
 r_max: 5.0                                                                   # cutoff radius in length units, here Angstrom, this is 
-num_layers: 6                                                                     # number of interaction blocks, we find 3-5 to work 
-num_layers_charge: 0
+num_layers: 0                                                                     # number of interaction blocks, we find 3-5 to work 
+num_layers_charge: 4
 
 use_ewald_scaling: true
 
@@ -61,7 +62,7 @@ use_sc: true
 #  format: npz
 
 dataset: npz                                                             
-dataset_file_name: /work/10432/username/ls6/charge_project/gete_with_charge.npz
+dataset_file_name: /path/to/ls6/charge_project/gete_with_charge.npz
 npz_fixed_field_keys:
    - cell
    - pbc

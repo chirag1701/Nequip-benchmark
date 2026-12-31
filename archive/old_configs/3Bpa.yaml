@@ -62,7 +62,7 @@ pbc: True
 #  format: npz
 
 dataset: npz                                                             
-dataset_file_name: /work/10432/username/ls6/charge_project/bpa_charge.npz
+dataset_file_name: /path/to/ls6/charge_project/bpa_charge.npz
 npz_fixed_field_keys:
    - cell
    - pbc

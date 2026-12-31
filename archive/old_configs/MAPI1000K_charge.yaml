@@ -85,7 +85,7 @@ use_sc: true                                                                    
 # simply provide a single extxyz file that contains the structures together with energies and forces (generated with ase.io.write(atoms, format='extxyz', append=True))
 # for extxyz file
 dataset: ase
-dataset_file_name: /work/10432/username/ls6/charge_project/mapi-1000-with-charge.extxyz
+dataset_file_name: /path/to/ls6/charge_project/mapi-1000-with-charge.extxyz
 ase_args:
   format: extxyz
     # Ensure atomic numbers are included in the dataset

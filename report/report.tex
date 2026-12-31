@@ -32,7 +32,7 @@
 \lstset{basicstyle=\ttfamily\footnotesize,columns=fullflexible,keepspaces=true,aboveskip=4pt,belowskip=4pt}
 \setlength{\bibsep}{1pt}
 \renewcommand{\bibfont}{\footnotesize}
-\hypersetup{pdftitle={Dividing Depth between Charges and Geometry in NequIP},pdfauthor={Chirag Sindhwani}}
+\hypersetup{pdftitle={Dividing Depth between Charges and Geometry in NequIP},pdfauthor={Chirag Sindhwani and Zeeshan Ahmad}}
 \renewcommand{\topfraction}{0.9}
 \renewcommand{\dbltopfraction}{0.9}
 \renewcommand{\bottomfraction}{0.6}
@@ -41,7 +41,9 @@
 \renewcommand{\dblfloatpagefraction}{0.8}
 
 \title{\bfseries Dividing Depth between Charges and Geometry in NequIP:\\ A Benchmark on 3BPA, GeTe and MAPI}
-\author{Chirag Sindhwani\\[2pt] \normalsize Indian Institute of Technology (BHU), Varanasi, India}
+\author{Chirag Sindhwani$^{1}$ and Zeeshan Ahmad$^{2}$\\[4pt]
+  \normalsize $^{1}$Indian Institute of Technology (BHU), Varanasi, India\\
+  \normalsize $^{2}$Department of Mechanical Engineering, Texas Tech University, Lubbock, Texas 79409, USA}
 \date{\normalsize December 2026}
 
 \begin{document}
@@ -49,7 +51,7 @@
 
 \begin{abstract}
 \noindent
-Charge-aware variants of the NequIP interatomic potential divide their layers between a network that predicts atomic charges and a network that predicts the energy. I compare NequIP with two such variants, NequIP-LR (charge equilibration) and NequIP-NoQeQ (directly predicted charges), on the molecule 3BPA, on GeTe and on methylammonium lead iodide (MAPI), using \NumRuns\ trained models. On the test sets, none of the divisions improves clearly on a plain NequIP model with the same number of layers. The charges learned from energies and forces do not resemble charges from density functional theory. While checking the models I found three problems that affect how the results can be read. The public code of both charge models omits almost all terms of the Ewald sum, so none of the models contains a Coulomb interaction between atoms. GeTe cannot separate good models from bad ones, because its training set begins with an unrelaxed structure. On MAPI, the training program often saves an early epoch, and an apparent advantage of the charge models over NequIP disappears when the last epoch is used instead. The results therefore describe the effect of charges as additional atomic features, not the effect of long-range electrostatics. All data, models and scripts are available.
+Charge-aware variants of the NequIP interatomic potential divide their layers between a network that predicts atomic charges and a network that predicts the energy. We compare NequIP with two such variants, NequIP-LR (charge equilibration) and NequIP-NoQeQ (directly predicted charges), on the molecule 3BPA, on GeTe and on methylammonium lead iodide (MAPI), using \NumRuns\ trained models. On the test sets, none of the divisions improves clearly on a plain NequIP model with the same number of layers. The charges learned from energies and forces do not resemble charges from density functional theory. While checking the models we found three problems that affect how the results can be read. The public code of both charge models omits almost all terms of the Ewald sum, so none of the models contains a Coulomb interaction between atoms. GeTe cannot separate good models from bad ones, because its training set begins with an unrelaxed structure. On MAPI, the training program often saves an early epoch, and an apparent advantage of the charge models over NequIP disappears when the last epoch is used instead. The results therefore describe the effect of charges as additional atomic features, not the effect of long-range electrostatics. All data, models and scripts are available.
 \end{abstract}
 
 \section{Introduction}
@@ -58,7 +60,7 @@ Machine learning interatomic potentials reproduce energies and forces from densi
 
 NequIP-LR \cite{maruf2025} follows this approach with two equivariant networks. The first predicts electronegativities, from which charge equilibration gives the charges. The second predicts the short-range energy from the elements and the charges. Such a model raises a practical question: with a fixed number of layers, how many should be spent on the charges, and how many on the energy?
 
-This report studies the question on three benchmark systems. It asks whether the charge models are more accurate than NequIP, how the division of the layers affects the error, and whether the learned charges are physically meaningful. It also documents errors that I found in the code, in the data and in the selection of the models, and shows how they change the conclusions. All models were trained on energies and forces only. Systems that need charge transfer beyond the range of a local model, and training with reference charges, are treated in Ref.~\cite{maruf2025} and are not covered here.
+This report studies the question on three benchmark systems. It asks whether the charge models are more accurate than NequIP, how the division of the layers affects the error, and whether the learned charges are physically meaningful. It also documents errors that we found in the code, in the data and in the selection of the models, and shows how they change the conclusions. All models were trained on energies and forces only. Systems that need charge transfer beyond the range of a local model, and training with reference charges, are treated in Ref.~\cite{maruf2025} and are not covered here.
 
 \section{Models}
 
@@ -152,7 +154,7 @@ On 3BPA and MAPI, a few charge models were trained with other settings for the c
 
 The errors are mean absolute errors (MAE) on the test frames. For scale, a model that predicts zero force has a force MAE of 998\meva\ on 3BPA, 363\meva\ on GeTe and 680\meva\ on MAPI.
 
-\paragraph{Choice of the weights.} The training program saves the epoch with the lowest validation loss. On 3BPA this is close to the last epoch. On MAPI it is often a very early one, for reasons explained in Section~\ref{sec:selection}. For every MAPI model I therefore evaluated both the saved weights and those of the last epoch, and report the set with the lower force error on the validation frames. The test frames were not used for this choice.
+\paragraph{Choice of the weights.} The training program saves the epoch with the lowest validation loss. On 3BPA this is close to the last epoch. On MAPI it is often a very early one, for reasons explained in Section~\ref{sec:selection}. For every MAPI model we therefore evaluated both the saved weights and those of the last epoch, and report the set with the lower force error on the validation frames. The test frames were not used for this choice.
 
 \section{Results}
 
@@ -239,7 +241,7 @@ Figure~\ref{fig:cutoff} compares cutoff radii of 3, 4 and 5\,\AA\ for NequIP-LR.
 \subsection{Learned charges}
 \label{sec:charges}
 
-For 100 test frames of 3BPA, I computed atomic charges with DFT ($\omega$B97X/6-31G(d) \cite{chai2008}, MBIS partitioning \cite{verstraelen2016}, Psi4 \cite{smith2020}). These calculations reproduce the forces of the dataset to within 3.4\meva, so the level of theory is the same. The mean DFT charges are $-0.69$\,e on nitrogen, $-0.34$\,e on oxygen, $-0.03$\,e on carbon and $+0.17$\,e on hydrogen.
+For 100 test frames of 3BPA, we computed atomic charges with DFT ($\omega$B97X/6-31G(d) \cite{chai2008}, MBIS partitioning \cite{verstraelen2016}, Psi4 \cite{smith2020}). These calculations reproduce the forces of the dataset to within 3.4\meva, so the level of theory is the same. The mean DFT charges are $-0.69$\,e on nitrogen, $-0.34$\,e on oxygen, $-0.03$\,e on carbon and $+0.17$\,e on hydrogen.
 
 The learned charges do not follow this pattern (Fig.~\ref{fig:charges}). NequIP-LR 4+4 predicts charges close to zero, with a correlation of $r = \Q{3bpa_lr_4-4}$. Over all models the correlation ranges from \ChargeR. Even its sign is arbitrary, which is plausible because nothing in the training data distinguishes a positive from a negative charge. In NequIP-NoQeQ the charges of a neutral frame add up to \NetBpa\,e on 3BPA, \NetGeTe\,e on GeTe and \NetMAPI\,e on MAPI, depending on the model. The accuracy of a model says nothing about its charges: NequIP-NoQeQ 4+2 and 4+0 have force errors of \F{3bpa_noqeq_4-2} and \F{3bpa_noqeq_4-0}\meva\ on 3BPA, but correlations of \Q{3bpa_noqeq_4-2} and \Q{3bpa_noqeq_4-0}.
 
@@ -297,7 +299,7 @@ Two tests show the effect. For rock salt, the code gives a Madelung constant of 
   \label{fig:electrostatics}
 \end{figure}
 
-All charge models in this study use this code. I examined the matrix $A$ of six trained models, and all of its off-diagonal elements are zero. Equation~\eqref{eq:qeq} then has the solution
+All charge models in this study use this code. We examined the matrix $A$ of six trained models, and all of its off-diagonal elements are zero. Equation~\eqref{eq:qeq} then has the solution
 \begin{equation}
   q_i = -\frac{\chi_i + \lambda}{A_{ii}} ,
   \label{eq:local}
@@ -313,7 +315,7 @@ The trained weights cannot be repaired by correcting the code. They were fitted 
 
 The training program averages the validation loss over batches. The 100 validation frames of MAPI form batches of 32, 32, 32 and 4 frames, so each of the last four frames has eight times the weight of the others. One of them has a force of 33\,eV/\AA. The saved epoch is the one that happens to describe this frame well. For NequIP with four layers it is epoch 8 of 769, with a test error of \Fbest{mapi_nequip_4}\meva, against \Flast{mapi_nequip_4}\meva\ after the last epoch.
 
-Figure~\ref{fig:selection} shows this for all MAPI models. In \MapiLast\ of \MapiRuns\ runs the last epoch has a lower validation force error than the saved one, and in \MapiLarge\ runs the test error is lower by more than 10\meva. NequIP was affected more than the charge models. With the saved weights, NequIP with four layers (\Fbest{mapi_nequip_4}\meva) appears far worse than NequIP-LR 4+4 (\Fbest{mapi_lr_4-4}\meva) and NequIP-NoQeQ 4+4 (\Fbest{mapi_noqeq_4-4}\meva). With the last epoch, the three errors are \Flast{mapi_nequip_4}, \Flast{mapi_lr_4-4} and \Flast{mapi_noqeq_4-4}\meva. The large improvement that I had attributed to the charges in earlier versions of this study came from this effect.
+Figure~\ref{fig:selection} shows this for all MAPI models. In \MapiLast\ of \MapiRuns\ runs the last epoch has a lower validation force error than the saved one, and in \MapiLarge\ runs the test error is lower by more than 10\meva. NequIP was affected more than the charge models. With the saved weights, NequIP with four layers (\Fbest{mapi_nequip_4}\meva) appears far worse than NequIP-LR 4+4 (\Fbest{mapi_lr_4-4}\meva) and NequIP-NoQeQ 4+4 (\Fbest{mapi_noqeq_4-4}\meva). With the last epoch, the three errors are \Flast{mapi_nequip_4}, \Flast{mapi_lr_4-4} and \Flast{mapi_noqeq_4-4}\meva. The large improvement that we had attributed to the charges in earlier versions of this study came from this effect.
 
 \begin{figure}[t]
   \centering
@@ -328,7 +330,7 @@ The problem is easy to avoid. The best epoch can be selected by the validation f
 \label{sec:limitations}
 
 \begin{itemize}\setlength{\itemsep}{2pt}
-  \item \textbf{Electrostatics.} The charge models are not the models that their authors intended. The results do not show whether long-range electrostatics helps on these systems.
+  \item \textbf{Electrostatics.} The charge models do not include the electrostatics they were designed to have. The results do not show whether long-range electrostatics helps on these systems.
   \item \textbf{One seed.} Each configuration was trained with a single seed. Second trainings with the same seed and settings gave nearly the same errors. On MAPI, two NequIP-LR models were also trained with 20 instead of 15 charge bins. The errors with 15 and 20 bins were \F{mapi_lr_5-1} and \F{mapi_lr_5-1_repeat1}\meva\ for 5+1, and \F{mapi_lr_2-4} and \F{mapi_lr_2-4_repeat1}\meva\ for 2+4. Such a small change to the model should matter little, so differences of this size between single MAPI runs may be due to chance.
   \item \textbf{Training settings.} NequIP and the charge models were trained with different settings on MAPI, and a few charge models use different charge bins. The number of parameters also differs between models with the same number of layers.
   \item \textbf{GeTe.} The first 60 training frames have forces up to 90 times larger than the test frames. They determine the normalisation and dominate the loss, and every model reaches its lowest validation loss after one or two epochs. The data were used unchanged. New runs should leave these frames out.
